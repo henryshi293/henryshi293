@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/shuyu-shi-henry293"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://github.com/henryshi293/F1_Pit_Wall_Strategist"><img src="https://img.shields.io/badge/F1_Pit_Wall_Strategist-E10600?style=for-the-badge&logo=f1&logoColor=white" alt="F1 Pit Wall Strategist" /></a>
+  <a href="https://github.com/henryshi293/F1_Pit_Wall_Strategist"><img src="https://img.shields.io/badge/Pit_Wall_Strategist-E10600?style=for-the-badge" alt="Pit Wall Strategist" /></a>
 </p>
 
 </div>
@@ -32,7 +32,7 @@ I'm a fourth-year student at **UBC**, graduating in **May 2028**.
 
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
-| 🏎️ **[F1 Pit Wall Strategist](https://github.com/henryshi293/F1_Pit_Wall_Strategist)** | Predicts tyre wear from 119k laps across 130 races, then turns it into pit-stop advice through an AI race engineer and a dashboard | `Python` `scikit-learn` `Gemini` `Streamlit` |
+| 🏎️ **[Pit Wall Strategist](https://github.com/henryshi293/F1_Pit_Wall_Strategist)** | Predicts F1 tyre wear from 119k laps across 130 races, then turns it into pit-stop advice through an AI race engineer and a dashboard | `Python` `scikit-learn` `Gemini` `Streamlit` |
 | 🛡️ **[Aegis](https://github.com/henryshi293/Aegis)** | Disaster-response app built by a team at Hack the Coast 2026. I worked on the backend: the database and the priority sorting of incidents | `FastAPI` `MongoDB` `React` |
 | ♠️ **[Poker Solver](https://github.com/henryshi293/Poker_Solver)** | Estimates the odds of winning a Texas Hold'em hand by simulating thousands of deals | `Python` |
 | 🤖 **[Maze robot](https://github.com/henryshi293/COGS300_Lab)** | Team robot for a UBC Cognitive Systems course, third among all teams that term. I built the infrared line-following | `Arduino` `C++` |
