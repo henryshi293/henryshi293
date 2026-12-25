@@ -39,6 +39,14 @@ I'm a fourth-year student at **UBC**, graduating in **May 2028**.
 
 ---
 
+## 🚧 Work in progress
+
+| Project | What it will be |
+| :--- | :--- |
+| 🏁 **F1 AI agent** | A free personal agent for F1 fans. Before each race weekend, it briefs you on your favourite driver at your level of F1 knowledge, with sourced facts and short linked news |
+
+---
+
 ## 💼 Experience
 
 ### **Jiangsu Cytoderm** · _AI Software Engineering Intern_
