@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="I turn messy data into tools people can use" width="820" />
+<img src="banner.svg" alt="I turn messy data into tools people can use" width="820" />
 
 <h1>Henry Shi</h1>
 
