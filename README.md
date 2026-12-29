@@ -33,6 +33,7 @@ I'm a fourth-year student at **UBC**, graduating in **May 2028**.
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
 | 🏎️ **[Pit Wall Strategist](https://github.com/henryshi293/Pit_Wall_Strategist)** | Predicts F1 tyre wear from 119k laps across 130 races, then turns it into pit-stop advice through an AI race engineer and a dashboard | `Python` `scikit-learn` `Gemini` `Streamlit` |
+| 📝 **[Aced It](https://claude.ai/artifact/MAVwp5aMbjhvfW8KtK5CB7)** | Exam review website: students add their course files and graded exams, and it finds where they lost marks, then builds a daily plan, practice questions and mock exams. Also an [installable skill](https://github.com/henryshi293/Aced_It_Exam_Review) for AI coding tools | `JavaScript` `Claude` |
 | 🛡️ **[Aegis](https://github.com/henryshi293/Aegis)** | Disaster-response app built by a team at Hack the Coast 2026. I worked on the backend: the database and the priority sorting of incidents | `FastAPI` `MongoDB` `React` |
 | ♠️ **[Poker Solver](https://github.com/henryshi293/Poker_Solver)** | Estimates the odds of winning a Texas Hold'em hand by simulating thousands of deals | `Python` |
 | 🤖 **[Maze robot](https://github.com/henryshi293/COGS300_Lab)** | Team robot for a UBC Cognitive Systems course, third among all teams that term. I built the infrared line-following | `Arduino` `C++` |
