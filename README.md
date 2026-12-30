@@ -44,7 +44,7 @@ I'm a fourth-year student at **UBC**, graduating in **May 2028**.
 
 | Project | What it will be |
 | :--- | :--- |
-| 🏁 **[Race Weekend Briefing](https://github.com/henryshi293/race-weekend-briefing)** | A free personal AI agent for F1 fans. Before each race weekend, it briefs you on your favourite driver or team at your level of F1 knowledge, with sourced facts and short linked news. Planned, with the build starting in January 2027 |
+| 🏁 **[Formula Breaking](https://github.com/henryshi293/formula-breaking)** | Emails race fans a checked briefing before each race, written by an AI agent for the driver and team they follow. Planned, with the build starting in January 2027 |
 
 ---
 
